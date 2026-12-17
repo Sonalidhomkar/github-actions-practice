@@ -1,0 +1,6 @@
+
+FROM nginx:alpine
+
+RUN echo '<h1>Day 45 - Docker CI/CD Pipeline Successful!</h1>' > /usr/share/nginx/html/index.html
+
+EXPOSE 80
